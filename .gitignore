@@ -1,0 +1,6 @@
+node_modules/
+playwright-report/
+screenshots/
+test-results/
+trace/
+playwright.png
